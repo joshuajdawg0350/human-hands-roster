@@ -12,4 +12,4 @@ Post a job: https://jdawgsindustries.com/human-hands/board.html
 
 No ads. We never sell your information.
 
-© J-Dawgs Industries
+© J-Dawgs Industries LLC
